@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none" role="img" aria-label="SLText icon">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="16" x2="480" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111a2b"/>
+      <stop offset="0.55" stop-color="#0b101a"/>
+      <stop offset="1" stop-color="#080b11"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="256" y1="120" x2="256" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.62" stop-color="#e6edf9"/>
+      <stop offset="1" stop-color="#b9c8de"/>
+    </linearGradient>
+    <linearGradient id="border" x1="16" y1="16" x2="496" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0.18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(256 236) rotate(90) scale(226)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="0.55" stop-color="#8b5cf6" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#cbd5e1" fill-opacity="0.10"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" fill-opacity="0.025"/>
+    </pattern>
+    <clipPath id="slice-a">
+      <rect x="120" y="206" width="272" height="30"/>
+    </clipPath>
+    <clipPath id="slice-b">
+      <rect x="120" y="304" width="272" height="22"/>
+    </clipPath>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#dots)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#scan)"/>
+  <rect x="16.75" y="16.75" width="478.5" height="478.5" rx="111.25" stroke="url(#border)" stroke-width="1.5"/>
+  <ellipse cx="256" cy="240" rx="228" ry="206" fill="url(#glow)"/>
+
+  <!-- soft glow behind the glyph -->
+  <text x="256" y="372" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="330" font-weight="700" fill="#22d3ee" fill-opacity="0.35" filter="url(#blur)">S</text>
+
+  <!-- main glyph -->
+  <text x="256" y="372" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="330" font-weight="700" fill="url(#mark)">S</text>
+
+  <!-- glitch slices -->
+  <g clip-path="url(#slice-a)">
+    <text x="249" y="372" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="330" font-weight="700" fill="#22d3ee" fill-opacity="0.9">S</text>
+  </g>
+  <g clip-path="url(#slice-b)">
+    <text x="264" y="372" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="330" font-weight="700" fill="#f472b6" fill-opacity="0.82">S</text>
+  </g>
+
+  <!-- glitch accent lines -->
+  <rect x="146" y="206" width="72" height="2" rx="1" fill="#22d3ee" fill-opacity="0.65"/>
+  <rect x="330" y="234" width="44" height="2" rx="1" fill="#22d3ee" fill-opacity="0.35"/>
+  <rect x="196" y="304" width="88" height="1.5" rx="0.75" fill="#f472b6" fill-opacity="0.55"/>
+  <rect x="368" y="326" width="30" height="1.5" rx="0.75" fill="#f472b6" fill-opacity="0.32"/>
+</svg>

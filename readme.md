@@ -1,30 +1,47 @@
-# sltext — Still Life Text
+<p align="center">
+  <img src="assets/sltext-banner.svg" alt="SLText — Still Life Text" width="100%">
+</p>
 
-**Transform ordinary text into distorted typography.**
+<h1 align="center">SLText</h1>
 
-`sltext` (Still Life Text) is a lightweight command-line utility written in Rust that transforms text by randomly replacing selected characters with visually similar, distorted Unicode characters.
+<p align="center">
+  <b>Still Life Text</b> — a tiny Rust CLI that beautifully corrupts your text.
+</p>
 
-The idea is simple: preserve the original structure of a text while giving individual letters a slightly corrupted appearance.
+<p align="center">
+  <i>Красиво портит текст.</i>
+</p>
+
+<p align="center">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-2024-0b101a?style=flat-square&logo=rust&logoColor=67e8f9">
+  <img alt="Interface: CLI" src="https://img.shields.io/badge/interface-CLI-0b101a?style=flat-square&logo=gnubash&logoColor=67e8f9">
+  <img alt="Unicode" src="https://img.shields.io/badge/Unicode-ready-0b101a?style=flat-square&logo=unicode&logoColor=67e8f9">
+  <img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-8b5cf6?style=flat-square">
+</p>
+
+`sltext` randomly replaces a percentage of characters with visually similar Unicode glyphs. The text keeps its structure and stays readable, but gains a slightly glitched, corrupted look.
 
 ## ✨ Features
 
-- **Random character transformation** — randomly selects characters to transform.
-- **Custom dictionary** — define your own character transformations.
-- **Adjustable intensity** — control the percentage of characters affected.
-- **Unicode support** — works with Unicode characters, including Cyrillic.
-- **Lightweight** — built with Rust and minimal dependencies.
+- **Random character transformation** — picks characters at random instead of applying a fixed pattern.
+- **Custom dictionaries** — define your own original → corrupted character mappings.
+- **Adjustable intensity** — control the percentage of characters affected, from `0` to `100`.
+- **Unicode-first** — works with Unicode text, including Cyrillic.
+- **Tiny and fast** — written in Rust with minimal dependencies.
+- **Looks great in a terminal** — ideal for banners, titles, bot messages, and stylish READMEs.
 
 ## 📸 Example
 
-```text
-Input:
-Still Life Text
+| Before | After |
+|:--|:--|
+| `Still Life Text` | `Stɨll Łifɛ Teẋt` |
 
-Output:
-Sȶill Lɨfe Tɇxt
+```console
+$ sltext "Still Life Text" 30 from-to.txt
+Stɨll Łifɛ Teẋt
 ```
 
-*Output is illustrative. Actual transformations depend on your dictionary and random selection.*
+> The output is randomized: every run can choose different characters. The result depends on the percentage and on your dictionary.
 
 ## ⚙️ Installation
 
@@ -35,16 +52,9 @@ Sȶill Lɨfe Tɇxt
 
 ### Build from source
 
-Clone the repository:
-
 ```bash
-git clone https://github.com/YOUR_USERNAME/sltext.git
+git clone https://github.com/abobaba678/sltext.git
 cd sltext
-```
-
-Build the project:
-
-```bash
 cargo build --release
 ```
 
@@ -60,93 +70,88 @@ target/release/sltext
 sltext "<text>" <percentage> <dictionary>
 ```
 
-### Arguments
-
 | Argument | Description |
-|---|---|
+|:--|:--|
 | `text` | Text to transform |
-| `percentage` | Percentage of characters to select (0–100) |
-| `dictionary` | Path to the transformation dictionary |
+| `percentage` | Percentage of characters to select (`0–100`) |
+| `dictionary` | Path to the replacement dictionary |
 
 ### Examples
 
-Transform 50% of the characters:
-
 ```bash
-sltext "Still Life Text" 50 from-to.txt
-```
+# Corrupt 30% of the characters
+sltext "Still Life Text" 30 from-to.txt
 
-Transform all characters:
-
-```bash
+# Corrupt every character
 sltext "Hello World" 100 from-to.txt
-```
 
-Transform 10% of the characters:
-
-```bash
+# Add just a subtle touch of glitch
 sltext "Rust is awesome" 10 from-to.txt
 ```
 
-Rust run:
+Run it directly through Cargo:
+
 ```bash
-cargo run "Hello, world!" 100 from-to.txt
+cargo run -- "Hello, world!" 100 from-to.txt
 ```
 
+## 📖 Dictionary format
 
-## 📖 Dictionary Format
-
-`sltext` uses a simple text-based dictionary to define character transformations.
-
-Each line contains two characters:
+The dictionary is a plain text file. Each line contains exactly two characters: the original character and its corrupted counterpart.
 
 ```text
-aȺ
-bɃ
-cȻ
-dĐ
-eɆ
-fƑ
+AȺ
+BɃ
+CȻ
+...
+aɑ
+bƀ
+cƈ
+...
 ```
 
-The first character represents the original letter, while the second represents its transformed version.
+The first character is matched in the input; the second replaces it. Characters that are not listed in the dictionary are left untouched.
 
-For example:
+A small example:
 
 ```text
-aȺ
-eɆ
-oØ
-sƧ
-tŦ
+aɑ
+eɛ
+oɵ
+sʂ
+tŧ
 ```
 
-When `sltext` encounters a selected character, it searches the dictionary for a matching original character and replaces it with the corresponding transformed character.
+You can create your own dictionaries for different alphabets, moods, and visual styles. The bundled [`from-to.txt`](from-to.txt) contains mappings for Latin, Cyrillic, and digits.
 
-You can create your own dictionaries for different visual styles and alphabets.
+## 🛠️ How it works
 
-## 🦀 Built With
-
-- **[Rust](https://www.rust-lang.org/)** — main programming language.
-- **[rand](https://crates.io/crates/rand)** — random character selection.
-
-## 🛠️ How It Works
-
-1. Reads the input text and converts it into a vector of Unicode characters.
+1. Reads the input text and splits it into Unicode characters.
 2. Loads transformation rules from the specified dictionary.
 3. Calculates how many characters should be selected based on the requested percentage.
-4. Randomly selects unique character positions.
-5. Searches for corresponding transformations in the dictionary.
+4. Picks unique random positions.
+5. Searches for the matching replacement in the dictionary.
 6. Reconstructs the resulting text and prints it to the terminal.
+
+## 🦀 Built with
+
+- **[Rust](https://www.rust-lang.org/)** — the main language.
+- **[rand](https://crates.io/crates/rand)** — random character selection.
+
+## 🤝 Contributing
+
+Ideas, new dictionaries, and pull requests are welcome. If you make something beautiful (or beautifully broken) with `sltext`, share it.
 
 ## 📄 License
 
-This project is open-source. 
-
-GPL 3.0 license
+Distributed under the **GNU General Public License v3.0**. See [`LICENSE`](LICENSE) for details.
 
 ---
 
 <p align="center">
-  <b>sltext — Give your text a different shape.</b>
+  <img src="assets/sltext-icon.svg" width="72" alt="SLText icon">
+</p>
+
+<p align="center">
+  <b>sltext</b> — give your text a different shape.
 </p>

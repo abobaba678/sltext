@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" fill="none" role="img" aria-label="SLText — Still Life Text banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d1524"/>
+      <stop offset="0.5" stop-color="#0a0f19"/>
+      <stop offset="1" stop-color="#070a10"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0.16"/>
+    </linearGradient>
+    <radialGradient id="glow-cyan" cx="260" cy="30" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#0891b2" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0891b2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="1430" cy="480" r="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.27"/>
+      <stop offset="0.52" stop-color="#7c3aed" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-teal" cx="820" cy="250" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wordmark" x1="0" y1="96" x2="0" y2="182" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.66" stop-color="#e8eef9"/>
+      <stop offset="1" stop-color="#b9c8de"/>
+    </linearGradient>
+    <linearGradient id="badge-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#182338"/>
+      <stop offset="1" stop-color="#0b1019"/>
+    </linearGradient>
+    <linearGradient id="badge-mark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b9c8de"/>
+    </linearGradient>
+    <linearGradient id="card-bg" x1="880" y1="96" x2="1512" y2="404" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e1625"/>
+      <stop offset="0.55" stop-color="#0a101b"/>
+      <stop offset="1" stop-color="#080c14"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.2" fill="#cbd5e1" fill-opacity="0.11"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#ffffff" fill-opacity="0.02"/>
+    </pattern>
+    <clipPath id="word-slice-a">
+      <rect x="186" y="130" width="430" height="7"/>
+    </clipPath>
+    <clipPath id="word-slice-b">
+      <rect x="186" y="156" width="430" height="5"/>
+    </clipPath>
+    <clipPath id="badge-slice-a">
+      <rect x="8" y="37" width="80" height="6"/>
+    </clipPath>
+    <clipPath id="badge-slice-b">
+      <rect x="8" y="55" width="80" height="4"/>
+    </clipPath>
+    <filter id="blur-card" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="blur-word" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="blur-output" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1600" height="500" rx="28" fill="url(#bg)"/>
+  <rect width="1600" height="500" rx="28" fill="url(#dots)"/>
+  <rect width="1600" height="500" rx="28" fill="url(#scan)"/>
+  <rect width="1600" height="500" rx="28" fill="url(#glow-cyan)"/>
+  <rect width="1600" height="500" rx="28" fill="url(#glow-violet)"/>
+  <rect width="1600" height="500" rx="28" fill="url(#glow-teal)"/>
+
+  <!-- decorative glitch accents -->
+  <rect x="1170" y="58" width="110" height="2" rx="1" fill="#22d3ee" fill-opacity="0.48"/>
+  <rect x="1300" y="66" width="38" height="2" rx="1" fill="#8b5cf6" fill-opacity="0.45"/>
+  <rect x="1410" y="440" width="102" height="2" rx="1" fill="#22d3ee" fill-opacity="0.45"/>
+  <rect x="1450" y="448" width="62" height="2" rx="1" fill="#8b5cf6" fill-opacity="0.42"/>
+  <rect x="1470" y="456" width="42" height="2" rx="1" fill="#22d3ee" fill-opacity="0.26"/>
+
+  <!-- logo badge -->
+  <g transform="translate(88 88)">
+    <rect width="96" height="96" rx="26" fill="url(#badge-bg)"/>
+    <rect width="96" height="96" rx="26" fill="url(#dots)"/>
+    <rect x="0.6" y="0.6" width="94.8" height="94.8" rx="25.4" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
+    <text x="48" y="70" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="62" font-weight="700" fill="url(#badge-mark)">S</text>
+    <g clip-path="url(#badge-slice-a)">
+      <text x="46" y="70" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="62" font-weight="700" fill="#22d3ee" fill-opacity="0.9">S</text>
+    </g>
+    <g clip-path="url(#badge-slice-b)">
+      <text x="50" y="70" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="62" font-weight="700" fill="#f472b6" fill-opacity="0.8">S</text>
+    </g>
+  </g>
+
+  <!-- wordmark -->
+  <text x="212" y="176" font-family="'DejaVu Sans Mono', monospace" font-size="100" font-weight="700" letter-spacing="-1.5" fill="#22d3ee" fill-opacity="0.16" filter="url(#blur-word)">SLTɛxt</text>
+  <text x="212" y="176" font-family="'DejaVu Sans Mono', monospace" font-size="100" font-weight="700" letter-spacing="-1.5" fill="url(#wordmark)">SLTɛxt</text>
+  <g clip-path="url(#word-slice-a)">
+    <text x="215" y="176" font-family="'DejaVu Sans Mono', monospace" font-size="100" font-weight="700" letter-spacing="-1.5" fill="#22d3ee" fill-opacity="0.8">SLTɛxt</text>
+  </g>
+  <g clip-path="url(#word-slice-b)">
+    <text x="209" y="176" font-family="'DejaVu Sans Mono', monospace" font-size="100" font-weight="700" letter-spacing="-1.5" fill="#f472b6" fill-opacity="0.65">SLTɛxt</text>
+  </g>
+
+  <!-- taglines -->
+  <text x="214" y="212" font-family="'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" letter-spacing="8" fill="#67e8f9" fill-opacity="0.92">STILL LIFE TEXT</text>
+  <text x="214" y="260" font-family="'DejaVu Sans Mono', monospace" font-size="27" fill="#b6c2d4">Красиво портит текст.</text>
+  <text x="214" y="296" font-family="'DejaVu Sans Mono', monospace" font-size="15" fill="#64748b">Replaces letters with look-alike Unicode glyphs.</text>
+
+  <!-- feature pills -->
+  <rect x="214" y="326" width="68" height="30" rx="15" fill="#0f1929" stroke="#26344a"/>
+  <text x="248" y="346" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="13" fill="#94a3b8">Rust</text>
+  <rect x="292" y="326" width="91" height="30" rx="15" fill="#0f1929" stroke="#26344a"/>
+  <text x="337.5" y="346" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="13" fill="#94a3b8">Unicode</text>
+  <rect x="393" y="326" width="60" height="30" rx="15" fill="#0f1929" stroke="#26344a"/>
+  <text x="423" y="346" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="13" fill="#94a3b8">CLI</text>
+
+  <!-- terminal card shadow -->
+  <rect x="892" y="120" width="632" height="308" rx="20" fill="#000000" fill-opacity="0.55" filter="url(#blur-card)"/>
+
+  <!-- terminal card -->
+  <rect x="880" y="96" width="632" height="308" rx="20" fill="url(#card-bg)" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+  <rect x="881" y="97" width="630" height="1" rx="0.5" fill="#ffffff" fill-opacity="0.06"/>
+  <line x1="881" y1="142" x2="1511" y2="142" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- window chrome -->
+  <circle cx="906" cy="119" r="6.5" fill="#ff5f57"/>
+  <circle cx="928" cy="119" r="6.5" fill="#febc2e"/>
+  <circle cx="950" cy="119" r="6.5" fill="#28c840"/>
+  <text x="1196" y="124" text-anchor="middle" font-family="'DejaVu Sans Mono', monospace" font-size="14" fill="#5b6b82">sltext — zsh</text>
+
+  <!-- command -->
+  <text x="912" y="186" font-family="'DejaVu Sans Mono', monospace" font-size="20" xml:space="preserve"><tspan fill="#34d399">$</tspan><tspan fill="#cbd5e1"> sltext </tspan><tspan fill="#fbbf24">"Still Life Text"</tspan><tspan fill="#a78bfa"> 30</tspan><tspan fill="#38bdf8"> from-to.txt</tspan></text>
+
+  <!-- corrupted output -->
+  <text x="912" y="248" font-family="'DejaVu Sans Mono', monospace" font-size="38" font-weight="700" fill="#22d3ee" fill-opacity="0.16" filter="url(#blur-output)">Stɨll Łifɛ Teẋt</text>
+  <text x="912" y="248" font-family="'DejaVu Sans Mono', monospace" font-size="38" font-weight="700" xml:space="preserve"><tspan fill="#f1f5f9">St</tspan><tspan fill="#67e8f9">ɨ</tspan><tspan fill="#f1f5f9">ll </tspan><tspan fill="#67e8f9">Ł</tspan><tspan fill="#f1f5f9">if</tspan><tspan fill="#67e8f9">ɛ</tspan><tspan fill="#f1f5f9"> Te</tspan><tspan fill="#67e8f9">ẋ</tspan><tspan fill="#f1f5f9">t</tspan></text>
+  <rect x="1262" y="218" width="13" height="34" rx="3" fill="#22d3ee" fill-opacity="0.9"/>
+
+  <!-- meta -->
+  <text x="912" y="292" font-family="'DejaVu Sans Mono', monospace" font-size="15" fill="#475569"># 30% corruption · 4 / 15 chars</text>
+  <line x1="912" y1="330" x2="1480" y2="330" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="912" y="364" font-family="'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="1.5" xml:space="preserve"><tspan fill="#64748b">UTF-8</tspan><tspan fill="#334155">  ·  random  ·  v0.1.0</tspan></text>
+
+  <!-- footer line -->
+  <text x="88" y="412" font-family="'DejaVu Sans Mono', monospace" font-size="13" fill="#3f4c63">sltext — give your text a different shape.</text>
+
+  <!-- frame -->
+  <rect x="0.75" y="0.75" width="1598.5" height="498.5" rx="27.25" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
