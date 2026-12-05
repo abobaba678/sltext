@@ -13,6 +13,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/abobaba678/sltext/actions/workflows/ci.yml">
+    <img alt="CI" src="https://github.com/abobaba678/sltext/actions/workflows/ci.yml/badge.svg">
+  </a>
+  <a href="https://github.com/abobaba678/sltext/releases/latest">
+    <img alt="Latest release" src="https://img.shields.io/github/v/release/abobaba678/sltext?style=flat-square&color=8b5cf6">
+  </a>
   <img alt="Rust" src="https://img.shields.io/badge/Rust-2024-0b101a?style=flat-square&logo=rust&logoColor=67e8f9">
   <img alt="Interface: CLI" src="https://img.shields.io/badge/interface-CLI-0b101a?style=flat-square&logo=gnubash&logoColor=67e8f9">
   <img alt="Unicode" src="https://img.shields.io/badge/Unicode-ready-0b101a?style=flat-square&logo=unicode&logoColor=67e8f9">
@@ -20,6 +26,12 @@
 </p>
 
 `sltext` randomly replaces a percentage of characters with visually similar Unicode glyphs. The text keeps its structure and stays readable, but gains a slightly glitched, corrupted look.
+
+## 📸 Demo
+
+<p align="center">
+  <img src="assets/demo.gif" alt="sltext corrupting the text 'Still Life Text'" width="820">
+</p>
 
 ## ✨ Features
 
@@ -45,12 +57,34 @@ Stɨll Łifɛ Teẋt
 
 ## ⚙️ Installation
 
-### Requirements
+### Prebuilt binaries
 
-- [Rust](https://www.rust-lang.org/tools/install)
-- Cargo
+Download an archive for your platform from the [Releases](https://github.com/abobaba678/sltext/releases/latest) page:
+
+| Platform | Archive |
+|:--|:--|
+| Linux x86_64 | `sltext-x86_64-unknown-linux-gnu.tar.gz` |
+| Linux aarch64 | `sltext-aarch64-unknown-linux-gnu.tar.gz` |
+| macOS (Intel + Apple Silicon) | `sltext-universal-apple-darwin.tar.gz` |
+| Windows x86_64 | `sltext-x86_64-pc-windows-msvc.zip` |
+
+Every archive includes the `sltext` binary, the bundled [`from-to.txt`](from-to.txt) dictionary, the README, and the license.
+
+### With Cargo
+
+```bash
+cargo install --git https://github.com/abobaba678/sltext --locked
+```
+
+Then fetch the bundled dictionary:
+
+```bash
+curl -LO https://raw.githubusercontent.com/abobaba678/sltext/master/from-to.txt
+```
 
 ### Build from source
+
+Requirements: [Rust](https://www.rust-lang.org/tools/install) and Cargo.
 
 ```bash
 git clone https://github.com/abobaba678/sltext.git
@@ -92,7 +126,7 @@ sltext "Rust is awesome" 10 from-to.txt
 Run it directly through Cargo:
 
 ```bash
-cargo run -- "Hello, world!" 100 from-to.txt
+cargo run --release -- "Hello, world!" 100 from-to.txt
 ```
 
 ## 📖 Dictionary format
@@ -141,6 +175,10 @@ You can create your own dictionaries for different alphabets, moods, and visual 
 ## 🤝 Contributing
 
 Ideas, new dictionaries, and pull requests are welcome. If you make something beautiful (or beautifully broken) with `sltext`, share it.
+
+- Found a bug or have an idea? [Open an issue](https://github.com/abobaba678/sltext/issues).
+- Made a new dictionary? Send a PR — visual styles are the heart of this project.
+- Enjoying `sltext`? A ⭐ helps other people discover it.
 
 ## 📄 License
 

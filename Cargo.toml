@@ -2,6 +2,13 @@
 name = "sltext"
 version = "0.1.0"
 edition = "2024"
+description = "Tiny Rust CLI that randomly corrupts text with visually similar Unicode glyphs"
+license = "GPL-3.0-only"
+repository = "https://github.com/abobaba678/sltext"
+homepage = "https://github.com/abobaba678/sltext"
+readme = "readme.md"
+keywords = ["unicode", "text", "glitch", "cli", "zalgo"]
+categories = ["command-line-utilities", "text-processing"]
 
 [dependencies]
 rand = "0.10.3"
